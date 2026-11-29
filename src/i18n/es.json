@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "Pulseboard",
+    "skip": "Saltar al contenido"
+  },
+  "nav": {
+    "label": "Navegación principal",
+    "feed": "Mi contenido",
+    "trending": "Tendencias",
+    "favorites": "Favoritos",
+    "settings": "Ajustes",
+    "account": "Cuenta",
+    "open": "Abrir menú",
+    "close": "Cerrar menú"
+  },
+  "header": {
+    "search": "Buscar noticias, películas y publicaciones",
+    "clear": "Borrar búsqueda",
+    "dark": "Activar modo oscuro",
+    "light": "Activar modo claro",
+    "language": "Idioma",
+    "signIn": "Iniciar sesión",
+    "accountOf": "Cuenta: {{name}}"
+  },
+  "type": {
+    "all": "Todo",
+    "news": "Noticias",
+    "movie": "Películas",
+    "social": "Social"
+  },
+  "category": {
+    "technology": "Tecnología",
+    "sports": "Deportes",
+    "finance": "Finanzas",
+    "entertainment": "Entretenimiento",
+    "health": "Salud",
+    "science": "Ciencia"
+  },
+  "card": {
+    "news": "Leer más",
+    "movie": "Reproducir",
+    "social": "Ver publicación",
+    "favorite": "Añadir {{title}} a favoritos",
+    "unfavorite": "Quitar {{title}} de favoritos",
+    "reorder": "Reordenar {{title}}. Arrastra o usa las flechas.",
+    "moved": "{{title}} movido a la posición {{position}} de {{total}}"
+  },
+  "dialog": {
+    "close": "Cerrar",
+    "original": "Abrir original",
+    "trailer": "Buscar tráiler",
+    "sample": "Es contenido de ejemplo ficticio, así que no hay página ni vídeo externo."
+  },
+  "feed": {
+    "title": "Tu contenido",
+    "subtitle": "Noticias, recomendaciones y publicaciones según tus intereses. Arrastra las tarjetas para ordenarlas.",
+    "resetOrder": "Restablecer orden",
+    "newPosts": "Ver publicaciones nuevas ({{total}})",
+    "empty": "Aún no hay contenido",
+    "emptyHint": "Añade más categorías o fuentes en Ajustes."
+  },
+  "trending": {
+    "title": "Tendencias del momento",
+    "subtitle": "Lo más popular de cada fuente.",
+    "mine": "Mis intereses",
+    "filter": "Filtrar por categoría"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "subtitle": "Todo lo que guardaste, aunque cambie tu contenido.",
+    "empty": "Todavía no hay favoritos",
+    "emptyHint": "Pulsa el corazón de una tarjeta para guardarla.",
+    "filter": "Filtrar por tipo"
+  },
+  "search": {
+    "title": "Resultados de «{{query}}»",
+    "typing": "Buscando…",
+    "empty": "Sin resultados",
+    "emptyHint": "Revisa la ortografía o prueba un término más general."
+  },
+  "state": {
+    "loading": "Cargando contenido",
+    "error": "No se pudo cargar el contenido",
+    "errorHint": "Comprueba tu conexión e inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "partial": "Fallaron algunas fuentes: {{sources}}.",
+    "degraded": "Servicio en directo no disponible para {{sources}}. Mostrando datos de ejemplo.",
+    "sample": "Datos de ejemplo: {{sources}}",
+    "more": "Cargar más",
+    "end": "Ya estás al día."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "subtitle": "Los cambios se guardan automáticamente en este navegador.",
+    "categories": "Categorías favoritas",
+    "categoriesHint": "Siempre queda al menos una.",
+    "sources": "Fuentes de contenido",
+    "hashtags": "Etiquetas seguidas",
+    "hashtagLabel": "Nueva etiqueta",
+    "add": "Añadir",
+    "remove": "Quitar #{{tag}}",
+    "appearance": "Apariencia",
+    "theme": {
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "live": "Actualizaciones sociales en tiempo real",
+    "reset": "Restablecer preferencias"
+  },
+  "account": {
+    "signInTitle": "Iniciar sesión",
+    "signUpTitle": "Crear cuenta",
+    "demo": "Autenticación de demostración: usa cualquier correo y una contraseña de 8 o más caracteres. No se guardan.",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "toSignUp": "¿Eres nuevo? Crea una cuenta",
+    "toSignIn": "¿Ya tienes cuenta? Inicia sesión",
+    "failed": "Error al iniciar sesión. Revisa tus datos.",
+    "profile": "Tu perfil",
+    "bio": "Biografía",
+    "color": "Color del avatar",
+    "save": "Guardar perfil",
+    "saved": "Perfil guardado.",
+    "saveFailed": "No se pudo guardar el perfil.",
+    "signOut": "Cerrar sesión"
+  }
+}

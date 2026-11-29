@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme tokens: switching the .dark class swaps every colour in the app. */
+:root {
+  --bg: #f4f5fa;
+  --surface: #ffffff;
+  --surface-2: #eceef6;
+  --text: #171a2b;
+  --muted: #555b73;
+  --border: #dcdfea;
+  --accent: #4338ca;
+  --on-accent: #ffffff;
+  --danger: #be123c;
+  --warn-bg: #fef3c7;
+  --warn-text: #713f12;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0d0f1a;
+  --surface: #161928;
+  --surface-2: #21253a;
+  --text: #eef0f8;
+  --muted: #a8aec6;
+  --border: #2c3148;
+  --accent: #a5b4fc;
+  --on-accent: #14163a;
+  --danger: #fb7185;
+  --warn-bg: #3b2f0b;
+  --warn-text: #fde68a;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-danger: var(--danger);
+  --color-warn-bg: var(--warn-bg);
+  --color-warn-text: var(--warn-text);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.25s, color 0.25s;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button:not(:disabled),
+select {
+  cursor: pointer;
+}
+/* Drag-and-drop card handle */
+button[data-handle] {
+  cursor: grab;
+}
+
+button[data-handle]:active {
+  cursor: grabbing;
+}
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-on-accent transition hover:opacity-90 disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-border bg-surface px-4 py-2 text-sm font-medium transition hover:bg-surface-2;
+  }
+  .icon-btn {
+    @apply inline-flex size-10 shrink-0 items-center justify-center rounded-lg transition hover:bg-surface-2;
+  }
+  .chip {
+    @apply rounded-full border border-border bg-surface px-4 py-1.5 text-sm font-medium transition hover:bg-surface-2 aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-on-accent;
+  }
+  .field {
+    @apply w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm;
+  }
+  .panel {
+    @apply rounded-2xl border border-border bg-surface p-5;
+  }
+  .card-grid {
+    @apply grid gap-5 sm:grid-cols-2 xl:grid-cols-3;
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    animation: none;
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "Pulseboard",
+    "skip": "Skip to content"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "feed": "My feed",
+    "trending": "Trending",
+    "favorites": "Favorites",
+    "settings": "Settings",
+    "account": "Account",
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "header": {
+    "search": "Search news, movies and posts",
+    "clear": "Clear search",
+    "dark": "Switch to dark mode",
+    "light": "Switch to light mode",
+    "language": "Language",
+    "signIn": "Sign in",
+    "accountOf": "Account: {{name}}"
+  },
+  "type": {
+    "all": "All",
+    "news": "News",
+    "movie": "Movies",
+    "social": "Social"
+  },
+  "category": {
+    "technology": "Technology",
+    "sports": "Sports",
+    "finance": "Finance",
+    "entertainment": "Entertainment",
+    "health": "Health",
+    "science": "Science"
+  },
+  "card": {
+    "news": "Read more",
+    "movie": "Play now",
+    "social": "View post",
+    "favorite": "Add {{title}} to favorites",
+    "unfavorite": "Remove {{title}} from favorites",
+    "reorder": "Reorder {{title}} (drag, or use arrow keys)",
+    "moved": "{{title}} moved to position {{position}} of {{total}}"
+  },
+  "dialog": {
+    "close": "Close",
+    "original": "Open original",
+    "trailer": "Find trailer",
+    "sample": "This is fictional sample content, so there is no external page or media to open."
+  },
+  "feed": {
+    "title": "Your feed",
+    "subtitle": "News, recommendations and posts picked from your interests. Drag cards to arrange them.",
+    "resetOrder": "Reset order",
+    "newPosts": "Show new posts ({{total}})",
+    "empty": "Nothing to show yet",
+    "emptyHint": "Try adding more categories or content sources in Settings."
+  },
+  "trending": {
+    "title": "Trending now",
+    "subtitle": "The most popular items in each source.",
+    "mine": "My interests",
+    "filter": "Filter by category"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "subtitle": "Everything you saved, available even when your feed changes.",
+    "empty": "No favorites yet",
+    "emptyHint": "Select the heart on any card to save it here.",
+    "filter": "Filter by type"
+  },
+  "search": {
+    "title": "Results for “{{query}}”",
+    "typing": "Searching…",
+    "empty": "No results found",
+    "emptyHint": "Check the spelling or try a broader word."
+  },
+  "state": {
+    "loading": "Loading content",
+    "error": "We couldn’t load content",
+    "errorHint": "Check your connection and try again.",
+    "retry": "Try again",
+    "partial": "Some sources failed to load: {{sources}}.",
+    "degraded": "Live service unavailable for {{sources}}. Showing sample data.",
+    "sample": "Sample data: {{sources}}",
+    "more": "Load more",
+    "end": "You’re all caught up."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Changes are saved in this browser automatically.",
+    "categories": "Favorite categories",
+    "categoriesHint": "At least one stays selected.",
+    "sources": "Content sources",
+    "hashtags": "Followed hashtags",
+    "hashtagLabel": "New hashtag",
+    "add": "Add",
+    "remove": "Remove #{{tag}}",
+    "appearance": "Appearance",
+    "theme": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "live": "Real-time social updates",
+    "reset": "Reset preferences"
+  },
+  "account": {
+    "signInTitle": "Sign in",
+    "signUpTitle": "Create account",
+    "demo": "Demo authentication: use any email and a password of 8 or more characters. Passwords are not stored.",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "toSignUp": "New here? Create an account",
+    "toSignIn": "Already have an account? Sign in",
+    "failed": "Sign-in failed. Check your email and password.",
+    "profile": "Your profile",
+    "bio": "Bio",
+    "color": "Avatar color",
+    "save": "Save profile",
+    "saved": "Profile saved.",
+    "saveFailed": "Could not save your profile.",
+    "signOut": "Sign out"
+  }
+}
